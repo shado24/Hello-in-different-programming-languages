@@ -1,0 +1,14 @@
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp.deps.json
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp.runtimeconfig.json
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp.dll
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp.pdb
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.AssemblyInfoInputs.cache
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.AssemblyInfo.cs
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.csproj.CoreCompileInputs.cache
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.dll
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/refint/HelloWorldApp.dll
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.pdb
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.genruntimeconfig.cache
+/home/maxence/hello in different programming languages/hello in c#/HelloWorldApp/obj/Debug/net8.0/ref/HelloWorldApp.dll
